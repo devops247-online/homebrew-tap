@@ -3,8 +3,8 @@
 class Shellclear < Formula
   desc "Find secrets in shell history and remove them without breaking the file"
   homepage "https://github.com/devops247-online/shellclear"
-  url "https://github.com/devops247-online/shellclear/archive/refs/tags/v0.3.2.tar.gz"
-  sha256 "53edb06e0a378d2b172bab55dd51c32b554066c3bbaae2729605d3588a291cf6"
+  url "https://github.com/devops247-online/shellclear/archive/refs/tags/v0.3.3.tar.gz"
+  sha256 "799a8c8df19dbc1683f12101c323c381ffa492f7758e976d570684fd79170c72"
   license "Apache-2.0"
   head "https://github.com/devops247-online/shellclear.git", branch: "main"
 
