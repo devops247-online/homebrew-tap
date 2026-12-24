@@ -3,8 +3,8 @@
 class Vth < Formula
   desc "Vault token helper: one token per VAULT_ADDR in the OS keychain"
   homepage "https://github.com/devops247-online/vth"
-  url "https://github.com/devops247-online/vth/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "e3b80b3f878e59a60aa87beea6a0944c4f6441bcd4ea902e2374e7477cb37e62"
+  url "https://github.com/devops247-online/vth/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "6f73914b1f6379fbaf694fdcd852a3936054a06003c0e34afd5b7b177d906ded"
   license "MIT"
   head "https://github.com/devops247-online/vth.git", branch: "main"
 
